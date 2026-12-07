@@ -1,72 +1,76 @@
 # 🌾 FARMERDIARY
-
 ### AI-Powered Decision Partner for Indian Farmers
 
-\<p align="center">
-&#x20; \*\*सही मंडी। सही समय। सही मुनाफ़ा।\*\*
-&#x20; \<br/>
-&#x20; Empowering Indian Farmers Through Smarter, Data-Driven Decisions.
-\</p>
+<p align="center">
+  <strong>सही मंडी। सही समय। सही मुनाफ़ा।</strong>
+  <br/>
+  Turning Agricultural Data into Smarter Farming Decisions.
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://farmerdiary-phi.vercel.app/](https://farmerdiary-phi.vercel.app/)">
-&#x20;   \<strong>🌐 Live Demo\</strong>
-&#x20; \</a>
-&#x20; \&nbsp; • \&nbsp;
-&#x20; \<a href="[https://github.com/guptajiankit601-gif/FarmerDiary](https://github.com/guptajiankit601-gif/FarmerDiary)">
-&#x20;   \<strong>💻 Source Code\</strong>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://farmerdiary-phi.vercel.app/">🌐 Live Demo</a> •
+  <a href="https://github.com/guptajiankit601-gif/FarmerDiary">💻 GitHub Repository</a>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Project-Prototype-orange?style=for-the-badge](https://img.shields.io/badge/Project-Prototype-orange?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/TypeScript-Language-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-Language-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Vite-Build_Tool-646CFF?style=for-the-badge&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-Build_Tool-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Deployed_on-Vercel-black?style=for-the-badge&logo=vercel](https://img.shields.io/badge/Deployed_on-Vercel-black?style=for-the-badge\&logo=vercel)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Prototype-orange?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/TypeScript-Language-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Vite-Build_Tool-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Deployment-Vercel-black?style=for-the-badge&logo=vercel"/>
+</p>
 
 ---
 
-## 📌 Overview
+## 📖 About FarmerDiary
 
-**FarmerDiary** is an AI-powered agricultural decision-support platform designed to help Indian farmers make informed decisions about crop profitability, mandi selection, farming expenses, crop planning, and storage.
+**FarmerDiary** is an agricultural decision-support platform designed to help Indian farmers make smarter, more informed and financially aware farming decisions.
 
-Most farmers can find the market price of their crops, but knowing the market price alone does not reveal how much money they will actually earn.
+Farmers often know the market price of their crops, but the market price alone does not tell them how much money they will actually earn.
 
-FarmerDiary addresses this gap by focusing on **Net Realisation — the actual amount a farmer can earn after accounting for farming and selling expenses.**
+Transportation, labour, commission, loading, unloading and other expenses can significantly reduce their final earnings.
 
-The platform brings essential agricultural tools together in a single, accessible interface, helping farmers move from simply checking prices to making smarter financial decisions.
+FarmerDiary addresses this gap by focusing on **Net Realisation — understanding the actual amount a farmer can earn after accounting for relevant costs.**
+
+By combining mandi price intelligence, profit calculations, expense tracking, crop planning and storage decision support, FarmerDiary brings essential agricultural tools together in one unified platform.
+
+> **Our vision: Move farmers from simply knowing market prices to understanding their actual profits.**
+
+---
 
 ## 🎯 The Problem
 
-Indian farmers face several interconnected challenges:
+Indian farmers face several challenges throughout the agricultural selling process:
 
-- **Price Uncertainty:** Comparing crop prices across different mandis is difficult.
-- **Hidden Expenses:** Transportation, commission, labour, loading and other charges reduce actual earnings.
-- **Profit Visibility:** Farmers often lack a consolidated view of their crop-wise and season-wise expenses.
-- **Selling Decisions:** Choosing between selling immediately, storing produce or travelling to another mandi involves uncertainty.
-- **Crop Risks:** Weather conditions and crop diseases can affect production and profitability.
-- **Storage Accessibility:** Finding suitable agricultural warehouses and understanding their costs can be challenging.
+- **Mandi Price Uncertainty:** Difficulty comparing crop prices across different markets.
+- **Hidden Selling Costs:** Transportation, commission, labour and other deductions reduce actual earnings.
+- **Lack of Profit Visibility:** Market price does not represent the farmer's final profit.
+- **Complex Selling Decisions:** Choosing whether to sell immediately, store produce or visit another mandi involves uncertainty.
+- **Expense Management:** Farming expenses are often difficult to organize and track season-wise.
+- **Agricultural Risks:** Weather conditions and crop diseases can affect productivity and profitability.
+- **Storage Accessibility:** Identifying suitable agricultural storage facilities can be challenging.
 
-**The real problem isn't just knowing the mandi price. It's knowing the actual profit.**
+### The Core Problem
+
+**A farmer may know the selling price of a quintal, but does the farmer know the actual amount that will reach their pocket?**
+
+That's the problem FarmerDiary aims to address.
+
+---
 
 ## 💡 Our Solution
 
-FarmerDiary combines market intelligence, financial calculations and agricultural decision-support tools into one platform.
+FarmerDiary provides a unified agricultural decision-support experience.
 
-Instead of showing only the selling price, it helps farmers understand the complete financial picture of their agricultural produce.
+Instead of focusing only on crop prices, the platform helps farmers understand the complete financial picture behind their agricultural decisions.
 
-### What makes FarmerDiary different?
-
-| Traditional Approach        | FarmerDiary Approach              |
-| --------------------------- | --------------------------------- |
-| Displays mandi prices       | Compares mandi prices             |
-| Shows selling price         | Calculates net realisation        |
-| Tracks market information   | Supports sell/store decisions     |
-| Expenses managed separately | Centralized digital expense diary |
-| General farming information | Crop-oriented decision support    |
-| Manual comparisons          | Data-assisted comparisons         |
+| Traditional Approach | FarmerDiary |
+|---|---|
+| Checks individual mandi prices | Compares mandi options |
+| Focuses on gross selling price | Calculates net realisation |
+| Tracks expenses separately | Organizes farming expenses |
+| Makes selling decisions manually | Supports sell vs store comparisons |
+| Uses scattered agricultural tools | Provides a unified platform |
 
 ---
 
@@ -74,68 +78,67 @@ Instead of showing only the selling price, it helps farmers understand the compl
 
 ### 01. 📊 Mandi Price Intelligence
 
-Make informed selling decisions through market price comparisons.
+Access and compare agricultural market price information.
 
-- Crop-wise mandi price information.
+- Crop-wise mandi prices.
 - Minimum, maximum and modal prices.
-- Comparison of different mandis.
+- Multiple mandi comparison.
 - Historical price trends.
+- Interactive charts.
 - Search and filtering options.
-- Market information with source transparency.
 
 ### 02. 💰 Net Profit Calculator
 
-Understand the actual financial return from your crop.
+Understand how much a farmer can actually earn after selling a crop.
 
 - Enter crop quantity and mandi price.
 - Calculate transportation expenses.
 - Include commission and mandi fees.
-- Account for loading, unloading and shrinkage.
+- Account for loading, unloading and other costs.
 - Calculate net realisation per quintal.
 - Estimate total crop profitability.
 
 ### 03. ⚖️ Sell vs Store Decision Support
 
-Compare different selling scenarios before making a decision.
+Evaluate different selling scenarios before making a decision.
 
-- Sell at the current mandi.
-- Compare prices at alternative mandis.
+- Compare current mandi selling options.
+- Explore alternative mandi prices.
 - Evaluate storage-related expenses.
-- Estimate future net realisation.
-- Compare potential profit differences.
-- Understand the reasoning behind recommendations.
+- Compare immediate selling and storage scenarios.
+- Estimate potential profit differences.
+- Present decision recommendations with supporting calculations.
 
 ### 04. 📝 Digital Expense Diary
 
-Keep farming expenses organized throughout the season.
+Maintain organized farming expense records.
 
 - Record crop-wise expenses.
 - Maintain season-wise records.
 - Categorize farming expenditures.
 - Add, edit and delete transactions.
-- Track total cultivation costs.
-- Visualize expenses through charts.
+- Track cultivation costs.
+- View expense summaries and charts.
 
 ### 05. 🌱 AI Crop & Season Planner
 
-Support better cultivation planning through crop comparisons.
+Support crop planning and financial evaluation.
 
 - Compare different crops.
 - View estimated cultivation costs.
 - Explore expected yield ranges.
-- Evaluate potential profitability.
+- Evaluate potential revenue.
 - Assess crop-related risks.
-- Understand important planning factors.
+- Support better cultivation planning.
 
 ### 06. 🩺 Crop Disease Detection
 
-Help farmers understand possible crop health issues.
+Explore crop health information through image-based analysis.
 
 - Upload crop images.
-- View possible disease identification.
-- Explore symptoms and potential causes.
+- View demonstration disease analysis.
+- Explore possible symptoms.
 - Access treatment and prevention guidance.
-- View confidence information.
 
 ### 07. 🌦️ Weather Advisory
 
@@ -143,27 +146,27 @@ Make farming decisions with weather information in mind.
 
 - Weather overview.
 - Forecast information.
-- Crop-oriented advisory.
-- Weather-related alerts.
+- Crop-related advisories.
+- Weather alerts.
 - Farming recommendations.
 
 ### 08. 🏬 Warehouse Directory
 
-Explore agricultural storage options.
+Explore agricultural storage opportunities.
 
 - Browse warehouse information.
 - Compare storage charges.
-- Check available capacity information.
-- Explore location details.
-- Submit warehouse enquiries.
+- View facility details.
+- Explore storage options.
+- Submit storage enquiries.
 
 ### 09. 🤖 AI Voice & Text Assistant
 
-Make agricultural information more accessible.
+Make agricultural assistance more accessible.
 
 - Hindi and English interaction.
-- Text-based agricultural assistance.
-- Voice input where browser support is available.
+- Text-based assistance.
+- Voice input where supported.
 - Suggested farming queries.
 - Navigation to relevant platform modules.
 
@@ -171,77 +174,86 @@ Make agricultural information more accessible.
 
 ## 🔄 How FarmerDiary Works
 
-The platform follows a simple decision-support workflow:
+The core workflow focuses on helping farmers understand their actual crop profitability.
 
 ```text
-       FARMER
-          |
-          ▼
-    Select Crop
-          |
-          ▼
-   Check Mandi Prices
-          |
-          ▼
-   Enter Crop Expenses
-          |
-          ▼
-  Calculate Net Realisation
-          |
-          ▼
-   Compare Selling Options
-          |
-          ▼
-  ┌─────────────────────┐
-  │   DECISION ENGINE   │
-  └─────────────────────┘
-          |
-     ┌────┼─────┐
-     ▼    ▼     ▼
-    SELL STORE  OTHER
-     NOW        MANDI
-          |
-          ▼
-   Better-Informed
-   Farming Decision
+              FARMER
+                 |
+                 ▼
+             SELECT CROP
+                 |
+                 ▼
+          CHECK MANDI PRICES
+                 |
+                 ▼
+          ENTER CROP EXPENSES
+                 |
+                 ▼
+       CALCULATE NET REALISATION
+                 |
+                 ▼
+         COMPARE SELLING OPTIONS
+                 |
+                 ▼
+          DECISION SUPPORT
+                 |
+          ┌──────┼───────┐
+          ▼      ▼       ▼
+         SELL   STORE   OTHER
+          NOW           MANDI
+                 |
+                 ▼
+       BETTER-INFORMED DECISION
 ```
 
-The objective is to make the farmer's decision process more transparent, understandable and financially informed.
+---
+
+## 📸 Application Screenshots
+
+### Farmer Dashboard
+
+<p align="center">
+  <img src="screenshots/dashboard.png" width="100%" alt="FarmerDiary Dashboard"/>
+</p>
+
+<p align="center">
+  <em>Unified farming dashboard with agricultural insights and key information.</em>
+</p>
+
+### Net Profit Calculator
+
+<p align="center">
+  <img src="screenshots/profit-calculator.png" width="100%" alt="FarmerDiary Net Profit Calculator"/>
+</p>
+
+<p align="center">
+  <em>Net Realisation Engine — understanding actual crop earnings after expenses.</em>
+</p>
 
 ---
 
 ## 🛠️ Technology Stack
 
-| Technology   | Application                          |
-| ------------ | ------------------------------------ |
-| React.js     | User interface development           |
-| TypeScript   | Type-safe development                |
-| Vite         | Development server and build tooling |
-| Tailwind CSS | Responsive UI styling                |
-| React Router | Application routing                  |
-| Recharts     | Interactive data visualization       |
-| Lucide React | Icons and interface elements         |
-| LocalStorage | Prototype data persistence           |
-| Git & GitHub | Version control                      |
-| Vercel       | Deployment and hosting               |
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| TypeScript | Type-safe development |
+| Vite | Development and build tooling |
+| Tailwind CSS | UI styling |
+| React Router | Application navigation |
+| Recharts | Data visualization |
+| Lucide React | Icons |
+| LocalStorage | Prototype data persistence |
+| Git & GitHub | Version control |
+| Vercel | Deployment and hosting |
 
 ---
 
-## 🖥️ Live Application
+## ⚙️ Getting Started
 
-\<p align="center">   \<a href="[https://farmerdiary-phi.vercel.app/](https://farmerdiary-phi.vercel.app/)">     \<strong>🚀 Explore FARMERDIARY\</strong>   \</a> \</p>
-
-Experience the platform and explore its agricultural decision-support modules.
-
----
-
-## ⚙️ Installation & Setup
-
-Want to run FarmerDiary locally? Follow these steps.
+Follow these steps to run FarmerDiary locally.
 
 ### Prerequisites
-
-Make sure you have installed:
 
 - Node.js
 - npm
@@ -253,7 +265,7 @@ Make sure you have installed:
 git clone https://github.com/guptajiankit601-gif/FarmerDiary.git
 ```
 
-### 2. Navigate to the Project
+### 2. Navigate to the Project Directory
 
 ```bash
 cd FarmerDiary
@@ -283,19 +295,33 @@ http://localhost:5173
 npm run build
 ```
 
-**Windows PowerShell note:** If PowerShell blocks `npm.ps1`, use `npm.cmd install`, `npm.cmd run dev` and `npm.cmd run build`.
+**Windows PowerShell:** If PowerShell blocks `npm.ps1`, use `npm.cmd install`, `npm.cmd run dev` and `npm.cmd run build`.
 
 ---
 
-## 📁 Project Highlights
+## 📁 Project Structure
 
-- Component-based React architecture.
-- Reusable UI components.
-- Dedicated agricultural feature modules.
-- Responsive application layouts.
-- Interactive charts and data visualizations.
-- Client-side state and demo-data persistence.
-- Structured routing and navigation.
+```text
+FarmerDiary/
+│
+├── public/
+├── screenshots/
+│   ├── dashboard.png
+│   └── profit-calculator.png
+│
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── hooks/
+│   └── ...
+│
+├── index.html
+├── package.json
+├── vite.config.ts
+└── README.md
+```
+
+*The structure above illustrates the main project organization; individual folders may vary in the repository.*
 
 ---
 
@@ -303,9 +329,7 @@ npm run build
 
 FarmerDiary aims to evolve into a more comprehensive agricultural decision-support ecosystem.
 
-Potential future enhancements include:
-
-- Integration with live Agmarknet and e-NAM market data.
+- Live Agmarknet and e-NAM market data integration.
 - Real-time weather API integration.
 - ML-powered crop disease identification.
 - AI-assisted crop price forecasting.
@@ -313,17 +337,17 @@ Potential future enhancements include:
 - Secure cloud-based farmer profiles.
 - Verified warehouse and buyer integrations.
 - Advanced multilingual voice assistance.
-- Reliable agricultural data integrations.
+- Improved agricultural data analytics.
 
 ---
 
 ## ⚠️ Prototype & Data Transparency
 
-FarmerDiary is currently a working prototype intended to demonstrate its user experience and core decision-support workflows.
+FarmerDiary is currently a prototype demonstrating its interface and core decision-support workflows.
 
-Certain modules use simulated data, sample market prices and demonstration logic. Actual real-time mandi information, production-grade AI disease diagnosis, verified warehouse services and reliable forecasting require further integrations.
+Certain modules use simulated data, sample market prices and demonstration logic. Real-time mandi feeds, production-grade AI disease detection, reliable forecasting and verified warehouse services require further integrations.
 
-Estimated prices, risk scores and recommendations are illustrative and should not be interpreted as guaranteed outcomes.
+Estimated prices, risk scores and recommendations are illustrative and should not be treated as guaranteed outcomes.
 
 ---
 
@@ -331,19 +355,19 @@ Estimated prices, risk scores and recommendations are illustrative and should no
 
 **Ankit Gupta**
 
-B.Tech | Computer Science & Engineering
+B.Tech — Computer Science & Engineering  
 Artificial Intelligence & Machine Learning
 
 - GitHub: [@guptajiankit601-gif](https://github.com/guptajiankit601-gif)
-- Project Repository: [FarmerDiary](https://github.com/guptajiankit601-gif/FarmerDiary)
+- Repository: [FarmerDiary](https://github.com/guptajiankit601-gif/FarmerDiary)
 - Live Application: [farmerdiary-phi.vercel.app](https://farmerdiary-phi.vercel.app/)
 
 ---
 
-\<p align="center">
-&#x20; \<strong>🌾 FARMERDIARY\</strong>
-&#x20; \<br/>
-&#x20; \<em>From Market Prices to Real Profits.\</em>
-&#x20; \<br/>\<br/>
-&#x20; Built with ❤️ to empower Indian farmers through technology.
-\</p>
+<p align="center">
+  <strong>🌾 FARMERDIARY</strong>
+  <br/>
+  <em>From Market Prices to Real Profits.</em>
+  <br/><br/>
+  Built with ❤️ to empower Indian farmers through technology.
+</p>

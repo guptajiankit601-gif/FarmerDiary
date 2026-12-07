@@ -208,30 +208,6 @@ The core workflow focuses on helping farmers understand their actual crop profit
 
 ---
 
-## 📸 Application Screenshots
-
-### Farmer Dashboard
-
-<p align="center">
-  <img src="screenshots/dashboard.png" width="100%" alt="FarmerDiary Dashboard"/>
-</p>
-
-<p align="center">
-  <em>Unified farming dashboard with agricultural insights and key information.</em>
-</p>
-
-### Net Profit Calculator
-
-<p align="center">
-  <img src="screenshots/profit-calculator.png" width="100%" alt="FarmerDiary Net Profit Calculator"/>
-</p>
-
-<p align="center">
-  <em>Net Realisation Engine — understanding actual crop earnings after expenses.</em>
-</p>
-
----
-
 ## 🛠️ Technology Stack
 
 | Technology | Purpose |

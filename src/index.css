@@ -1,0 +1,252 @@
+@import "tailwindcss";
+
+:root {
+  --ivory: #faf8f3;
+  --ink: #08090b;
+  --ink-muted: rgba(8, 9, 11, 0.72);
+  --ink-border: rgba(8, 9, 11, 0.14);
+  --lime: #cdf22b;
+  --blue: #a8c9c8;
+  --blue-soft: #d9e8e7;
+  --white: #ffffff;
+  --warn: #cc5500;
+  --font-display: "Bricolage Grotesque", "Inter", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-sans: "Inter", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-hindi: "Noto Sans Devanagari", "Inter", system-ui, sans-serif;
+}
+
+@theme {
+  --font-sans: "Inter", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-display: "Bricolage Grotesque", "Inter", "Noto Sans Devanagari", system-ui, sans-serif;
+
+  --color-ivory: #faf8f3;
+  --color-ink: #08090b;
+  --color-lime: #cdf22b;
+  --color-sage: #a8c9c8;
+  --color-sage-soft: #d9e8e7;
+
+  --color-soil-950: #102419;
+  --color-soil-900: #163828;
+  --color-soil-800: #1e4d36;
+  --color-soil-700: #276346;
+  --color-soil-100: #e5efe9;
+  --color-soil-50: #f2f7f4;
+
+  --color-harvest-600: #b45309;
+  --color-harvest-500: #d97706;
+  --color-harvest-400: #f59e0b;
+  --color-harvest-100: #fef3c7;
+  --color-harvest-50: #fffbeb;
+
+  --color-cream-50: #faf8f3;
+  --color-cream-100: #f3efe4;
+  --color-cream-200: #e7e0cf;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--ivory);
+    color: var(--ink);
+    min-height: 100dvh;
+  }
+
+  input,
+  select,
+  textarea {
+    font: inherit;
+    font-size: max(1rem, 1em);
+  }
+
+  select {
+    line-height: 1.4;
+    vertical-align: middle;
+  }
+
+  :focus-visible {
+    outline: 3px solid #08090b;
+    outline-offset: 2px;
+  }
+}
+
+/* Reference Landing Typography */
+.font-display {
+  font-family: var(--font-display);
+}
+
+.landing-h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 5.2vw, 4.4rem);
+  font-weight: 800;
+  line-height: 1.06;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+html[lang="hi"] .landing-h1 {
+  font-family: var(--font-hindi);
+  font-size: clamp(2.05rem, 4.6vw, 3.85rem);
+  line-height: 1.28;
+  letter-spacing: 0;
+}
+
+.landing-h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3.4vw, 2.8rem);
+  font-weight: 800;
+  line-height: 1.14;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+html[lang="hi"] .landing-h2 {
+  font-family: var(--font-hindi);
+  font-size: clamp(1.65rem, 3.1vw, 2.55rem);
+  line-height: 1.3;
+  letter-spacing: 0;
+}
+
+/* Reference Glassmorphism Surfaces */
+.glass-surface {
+  border-radius: 24px;
+  isolation: isolate;
+}
+
+.glass-navbar-scrolled {
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(26px) saturate(175%);
+  -webkit-backdrop-filter: blur(26px) saturate(175%);
+  border: 1px solid rgba(8, 9, 11, 0.12);
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.96), 0 12px 38px -14px rgba(8, 9, 11, 0.18);
+}
+
+.glass-frost {
+  background: rgba(255, 255, 255, 0.76);
+  backdrop-filter: blur(20px) saturate(165%);
+  -webkit-backdrop-filter: blur(20px) saturate(165%);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 18px 46px -18px rgba(8, 9, 11, 0.14);
+}
+
+.glass-solid-frost {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(8, 9, 11, 0.1);
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.95), 0 8px 28px -12px rgba(8, 9, 11, 0.1);
+}
+
+/* Visually hidden utility */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Validate input only after user interaction (:user-invalid + JS fallback) */
+.fd-input:is(:user-invalid, .user-invalid-fallback) {
+  border-color: #c2410c;
+  background-color: #fff7ed;
+}
+
+.fd-input:is(:user-invalid, .user-invalid-fallback) ~ .fd-error-msg {
+  display: flex;
+}
+
+.fd-input:is(:user-valid, .user-valid-fallback) {
+  border-color: #15803d;
+}
+
+/* Responsive container-query table pattern */
+.fd-table-wrapper {
+  overflow: auto;
+  max-inline-size: 100%;
+  container-type: inline-size;
+}
+
+.fd-responsive-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+}
+
+.fd-responsive-table thead {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+}
+
+@container (width < 640px) {
+  .fd-responsive-table--stackable,
+  .fd-responsive-table--stackable thead,
+  .fd-responsive-table--stackable tbody,
+  .fd-responsive-table--stackable tr,
+  .fd-responsive-table--stackable th,
+  .fd-responsive-table--stackable td {
+    display: block;
+  }
+
+  .fd-responsive-table--stackable thead {
+    display: none;
+  }
+
+  .fd-responsive-table--stackable tbody tr {
+    margin-block-end: 0.875rem;
+    border: 1px solid #e7e0cf;
+    border-radius: 0.875rem;
+    background: #ffffff;
+    overflow: hidden;
+  }
+
+  .fd-responsive-table--stackable tbody th {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 2;
+    background: #f3efe4;
+    padding: 0.75rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid #e7e0cf;
+  }
+
+  .fd-responsive-table--stackable tbody td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.625rem 1rem;
+    border-bottom: 1px solid #f3efe4;
+    text-align: right;
+  }
+
+  .fd-responsive-table--stackable tbody td:last-child {
+    border-bottom: 0;
+  }
+
+  .fd-responsive-table--stackable tbody td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #637166;
+    font-size: 0.75rem;
+    text-align: left;
+    flex-shrink: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
